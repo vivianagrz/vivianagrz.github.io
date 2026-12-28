@@ -135,6 +135,10 @@ body {
   image-rendering: auto;
 }
 
+.character-imposter {
+  transform: scale(0.92);
+}
+
 .character-cheerleader {
   transform: scale(1.08);
 }
@@ -149,7 +153,10 @@ body {
   position: relative;
   grid-row: 1;
   align-self: end;
-  width: 100%;
+  justify-self: center;
+  width: fit-content;
+  min-width: min(64px, 100%);
+  max-width: 100%;
   margin-bottom: 44px;
   padding: 12px clamp(8px, 1vw, 14px);
   border: 3px solid #39333e;
